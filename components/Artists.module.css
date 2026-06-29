@@ -1,0 +1,107 @@
+.section {
+  padding: 0 0 80px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+.visible { opacity: 1; transform: translateY(0); }
+
+.header { margin-bottom: 24px; }
+
+.heading {
+  font-family: var(--font-sans), sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--color-grey-100);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: -0.01em;
+}
+
+.count {
+  font-family: var(--font-sans), sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-grey-500);
+  background: var(--color-grey-950);
+  border: 1px solid var(--color-grey-900);
+  padding: 2px 8px;
+  border-radius: 20px;
+  letter-spacing: 0;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.artistCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: transparent;
+  transition: background 0.2s;
+}
+.artistCard:hover { background: var(--color-grey-950); }
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.avatarInitials {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-grey-400);
+  letter-spacing: 0.04em;
+}
+
+.info {}
+
+.name {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-grey-100);
+  margin-bottom: 2px;
+}
+
+.role {
+  font-size: 12px;
+  color: var(--color-grey-600);
+}
+
+.seeAllWrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.seeAll {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-grey-400);
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: color 0.2s, background 0.2s;
+}
+.seeAll:hover {
+  color: var(--color-grey-100);
+  background: var(--color-grey-950);
+}
+
+@media (max-width: 900px) {
+  .row { grid-template-columns: repeat(2, 1fr); }
+}
